@@ -1,23 +1,5 @@
 <div align="center">
 
-# 🚀 We Moved to **Ro-Studio**!
-
-### **All active Android development now lives in our new official repository:**
-
-# **[https://github.com/ro-stud/Ro-Studio](https://github.com/ro-stud/Ro-Studio)**
-
-<a href="https://github.com/ro-stud/Ro-Studio"><img src="https://img.shields.io/badge/Ro--Studio-github.com%2Fro--stud%2FRo--Studio-111218?style=for-the-badge&logo=github&logoColor=white" alt="Go to Ro-Studio repository"></a>
-<a href="https://github.com/ro-stud/Ro-Studio/releases"><img src="https://img.shields.io/badge/Download%20APKs-Releases-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Download Ro-Studio APKs"></a>
-<a href="https://discord.gg/WpWHUzXDsR"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Ro-Studio Discord"></a>
-
-</div>
-
-> [!NOTE]
-> **Use Ro-Studio instead:** This older `Rustudio-Android` repo is archived/superseded by **[Ro-Studio](https://github.com/ro-stud/Ro-Studio)** — featuring the Obsidian AMOLED landscape UI, GPU Gaussian `UIBlur`, Smart Bones, native Android Pointer Capture, 4-ABI signed APKs, and active updates.
->
-> Grab the latest Android APK from **[github.com/ro-stud/Ro-Studio/releases](https://github.com/ro-stud/Ro-Studio/releases)** and join our Discord at **[discord.gg/WpWHUzXDsR](https://discord.gg/WpWHUzXDsR)**!
-
----
 
 <p align="center">
   <img src="assets/icons/rustudio-256.png" width="128" alt="rustudio icon">
