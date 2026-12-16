@@ -37,7 +37,7 @@ pub const GAME: u8 = 2;
 pub const COMMAND: u8 = 1;
 /// Roblox's own CoreScripts (the in-game menu's Settings writing
 /// UserGameSettings: MasterVolume and friends are RobloxScript members).
-pub const CORE: u8 = 4;
+pub const CORE: u8 = 8;
 /// Studio plugins (printidentity prints 5 in a local plugin's Script, its
 /// ModuleScripts and spawned threads: measured in Studio 0.747, 2026-11-14).
 pub const PLUGIN_IDENT: u8 = 5;
