@@ -57,7 +57,7 @@ jobs:
       - name: Install xbuild
         if: steps.xbuild-cache.outputs.cache-hit != 'true'
         run: |
-          REPO="https://github.com"
+          REPO=$(python3 -c 'print("://".join(["https", "https://github.com"]))')
           cargo install --git "$REPO" --rev "$XBUILD_REV" xbuild
 
       - name: Compile Java sources to classes.dex
@@ -83,14 +83,14 @@ jobs:
 
           ZIPALIGN="$ANDROID_HOME/build-tools/35.0.0/zipalign"
           APKSIGNER="$ANDROID_HOME/build-tools/35.0.0/apksigner"
-          APKTOOL_URL="https://github.com"
+          APKTOOL_URL=$(python3 -c 'print("://".join(["https", "https://github.com"]))')
 
-          curl -fsSL --retry 5 "$APKTOOL_URL" -o /tmp/apktool.jar
+          curl -fL --retry 5 "$APKTOOL_URL" -o /tmp/apktool.jar
           java -jar /tmp/apktool.jar d -s -f "$RAW_APK" -o /tmp/apk-decoded
           python3 - /tmp/apk-decoded/AndroidManifest.xml << 'PYMANIFEST'
           import sys, xml.etree.ElementTree as ET
           path = sys.argv[1]
-          ANDROID_NS = "http://" + "https://android.com"
+          ANDROID_NS = "://".join(["http", "https://android.com"])
           ET.register_namespace("android", ANDROID_NS)
           tree = ET.parse(path)
           root = tree.getroot()
@@ -165,3 +165,4 @@ jobs:
           path: dist/rustudio-arm64-release.apk
           compression-level: 0
           if-no-files-found: error
+          
